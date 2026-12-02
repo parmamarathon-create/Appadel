@@ -31,7 +31,8 @@
     "1": "Manuale Operativo del Maestro di Padel (drill 1-50)",
     "2": "Manuale Operativo del Maestro di Padel - Volume 2 (drill 51-100)",
     "3": "Volume 3 - colpi base e volée (drill 101-150), creato per questa app",
-    "4": "Volume 4 - palla alta, uscite di parete e tattica (drill 151-200), creato per questa app"
+    "4": "Volume 4 - palla alta, uscite di parete e tattica (drill 151-200), creato per questa app",
+    "5": "Volume 5 - Allenamento a quattro giocatori, livello intermedio e avanzato (drill 201-250), creato per questa app"
   },
   "esercizi": [
     {
@@ -6325,6 +6326,1624 @@
       ],
       "varianti": [
         "Variante: M assegna a ogni allievo un obiettivo per la lezione successiva."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 201,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Dritto Cross, Cross, Lungolinea",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "diagonale",
+        "lungolinea",
+        "sequenza"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Costruire il punto con due dritti incrociati e un terzo colpo in linea.",
+      "disposizione": "A1 e A2 a fondo campo da un lato, A3 e A4 a fondo dall'altro; M a bordo campo come arbitro.",
+      "esecuzione": [
+        "Lo scambio parte con un dritto incrociato di A1 verso A3; i primi due colpi sono incrociati.",
+        "Il terzo colpo deve essere un dritto in linea, verso il corridoio laterale.",
+        "Dopo il terzo colpo il punto è libero. Chi sbaglia la sequenza perde il punto: si gioca a 10."
+      ],
+      "varianti": [
+        "Variante: M cambia la sequenza: un solo incrociato, poi la linea."
+      ],
+      "schema": "+------------------------------------+\n|      A4                    A3      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: Cross ─► Cross ─► Linea"
+    },
+    {
+      "id": 202,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Dritto Profondo contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "profondita",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare il dritto profondo da fondo contro una coppia a rete, senza regalare la rete.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a bordo campo.",
+      "esecuzione": [
+        "M lancia la palla ad A1, che gioca un dritto profondo verso A3 o A4.",
+        "A3 e A4 rispondono con volée controllate verso A1 o A2, senza cercare il vincente.",
+        "A1 e A2 si alternano sul dritto per 10 palle; poi le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 possono chiudere solo dopo 6 colpi."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► A1 ─► A3 ─► A2"
+    },
+    {
+      "id": 203,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Zona Premio sul Fondo: Dritto Profondo",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "gioco_a_punti",
+        "profondita"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Premiare il dritto che cade nella fascia finale del campo avversario.",
+      "disposizione": "Partita 2 contro 2; una fascia di 1,5 metri lungo il vetro di fondo segnata con nastro; M arbitro.",
+      "esecuzione": [
+        "Si gioca un game a punti.",
+        "Un dritto che cade nella fascia segnata vale 1 punto bonus.",
+        "Il bonus conta solo se la palla è giocata dal fondo campo. Vince la coppia che arriva a 10."
+      ],
+      "varianti": [
+        "Variante: La fascia si restringe a 1 metro."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 204,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rovescio in Linea, in Linea, Incrociato",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "lungolinea",
+        "diagonale",
+        "sequenza"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Alternare il rovescio in linea e il rovescio incrociato senza cambiare la preparazione.",
+      "disposizione": "A1 e A2 a fondo campo da un lato, A3 e A4 a fondo dall'altro; M a bordo campo come arbitro.",
+      "esecuzione": [
+        "A1 e A3 si scambiano due rovesci in linea di fila.",
+        "Il terzo rovescio deve essere incrociato, verso la diagonale libera.",
+        "Dopo il terzo colpo il punto è libero. Chi sbaglia la sequenza perde il punto: gioco a 10."
+      ],
+      "varianti": [
+        "Variante: Dopo ogni punto le coppie si scambiano di lato."
+      ],
+      "schema": "+------------------------------------+\n|      A4                    A3      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: Linea ─► Linea ─► Cross"
+    },
+    {
+      "id": 205,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rovescio Basso contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "profondita",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare il rovescio basso sui piedi della coppia a rete, impedendo la volée d'attacco.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a bordo campo.",
+      "esecuzione": [
+        "M lancia la palla ad A1, che gioca un rovescio basso verso i piedi di A3 o A4.",
+        "A3 e A4 possono chiudere solo se la palla sale sopra la cintura; altrimenti rialzano.",
+        "A1 e A2 si alternano sul rovescio per 10 palle, poi le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 giocano solo volée di blocco."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► A1 ─► A3 ─► A2"
+    },
+    {
+      "id": 206,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Rovescio: Due Lavorano, Due Recuperano",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "stazione",
+        "rotazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Accumulare ripetizioni di rovescio a ritmo costante, con recupero attivo dei compagni.",
+      "disposizione": "M con cesto a rete; A1 e A2 a fondo sul lato del rovescio; A3 e A4 a bordo campo a recuperare le palle.",
+      "esecuzione": [
+        "M lancia palle a velocità media sul lato del rovescio di A1 e A2, a turno.",
+        "A1 e A2 giocano 8 rovesci profondi a testa, con preparazione corta.",
+        "A3 e A4 raccolgono le palle e le rimettono nel cesto; dopo 4 minuti i ruoli si scambiano."
+      ],
+      "varianti": [
+        "Variante: Dopo 2 minuti M accorcia i tempi tra una palla e l'altra."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|                                    |\n|      A3                    A4      |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 207,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Dritto contro Palle Veloci dal Fondo",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare la volée di dritto profonda su palle a media velocità, avanzando di mezzo passo.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a bordo campo.",
+      "esecuzione": [
+        "A3 e A4 giocano palle a media velocità sul lato del dritto di A1 e A2.",
+        "A1 e A2 rispondono con volée di dritto profonde, avanzando di mezzo passo.",
+        "Dopo 10 volée le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 accelerano dopo 5 colpi."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: A3 ─► A1 ─► A4 ─► A2"
+    },
+    {
+      "id": 208,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Volée di Dritto con Cambio Rete",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "stazione",
+        "rotazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Ripetere la volée di dritto in coppia e imparare a cedere la rete al compagno di rotazione.",
+      "disposizione": "M a fondo campo con cesto; A1 e A2 a rete; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M lancia palle a metà altezza sul lato del dritto, alternando A1 e A2.",
+        "Chi riceve gioca una volée di dritto profonda; l'altro copre il centro.",
+        "Dopo 6 volée a testa le coppie cambiano: chi era a bordo campo entra."
+      ],
+      "varianti": [
+        "Variante: M aumenta la velocità del lancio dopo il primo cambio."
+      ],
+      "schema": "+------------------------------------+\n|                  M                 |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|      A3                    A4      |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 209,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Dritto nella Fascia dei Due Metri",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "gioco_a_punti",
+        "profondita"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Spingere la volée di dritto fino alla parte finale del campo avversario.",
+      "disposizione": "Partita 2 contro 2; i 2 metri vicino al vetro di fondo avversario segnati con nastro; M arbitro.",
+      "esecuzione": [
+        "Si gioca un game a punti.",
+        "Una volée di dritto che cade nella fascia segnata vale 1 punto bonus.",
+        "Vince la coppia che arriva prima a 10."
+      ],
+      "varianti": [
+        "Variante: Una volée di dritto che tocca il vetro di fondo dopo la fascia vale 2 punti."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 210,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rete contro Rete: Volée di Rovescio a 20",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "cooperativo",
+        "regolarita"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Controllare la volée di rovescio in un duello ravvicinato tra le due coppie.",
+      "disposizione": "Le due coppie a rete, a 2 metri dal nastro; M a bordo campo e conta i colpi.",
+      "esecuzione": [
+        "A1 e A3 si scambiano volée di rovescio lente e controllate.",
+        "Dopo ogni colpo chi ha giocato lascia il posto al compagno.",
+        "Obiettivo di gruppo: 20 volée consecutive senza che la palla tocchi terra; se cade si ricomincia."
+      ],
+      "varianti": [
+        "Variante: Si passa a 30 volée consecutive."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: A1 ─► A3 ─► A2 ─► A4"
+    },
+    {
+      "id": 211,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Rovescio Incrociata sul Fondista",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "diagonale",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare la volée di rovescio incrociata sul fondista, senza regalare il lob.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a bordo campo.",
+      "esecuzione": [
+        "A3 e A4 giocano palle a mezza altezza sul rovescio di A1 e A2.",
+        "A1 e A2 rispondono con una volée di rovescio incrociata, a una velocità che non permetta il lob.",
+        "Dopo 8 colpi a testa le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: I fondisti possono rispondere solo con un lob."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: A3 ─► A1 ─► A4"
+    },
+    {
+      "id": 212,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Punti con Volée di Rovescio nel Corridoio",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "gioco_a_punti",
+        "corridoio"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Cercare la volée di rovescio lungo il corridoio laterale durante la partita.",
+      "disposizione": "Partita 2 contro 2; il corridoio laterale largo 1 metro segnato con nastro; M arbitro.",
+      "esecuzione": [
+        "Si gioca un game a punti.",
+        "Una volée di rovescio che cade nel corridoio vale 1 punto bonus.",
+        "Vince la coppia che arriva prima a 10."
+      ],
+      "varianti": [
+        "Variante: Il corridoio si restringe a 60 cm."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 213,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Smash e Difesa a Coppie",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "smash",
+        "difesa",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Piazzare lo smash e difendere in coppia con il lob.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a rete con cesto vicino ad A3 e A4.",
+      "esecuzione": [
+        "M alza lob alti e lenti tra A1 e A2.",
+        "Chi colpisce gioca uno smash piazzato verso A3 o A4; il compagno copre.",
+        "A3 e A4 difendono ogni smash con un lob; dopo 8 smash le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: Lo smash vale solo se cade a metà campo avversario."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                                    |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► A3 ─► lob"
+    },
+    {
+      "id": 214,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Bandeja a Coppie a Rotazione",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "bandeja",
+        "stazione",
+        "rotazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Ripetere la bandeja profonda con il compagno che copre il centro.",
+      "disposizione": "M a fondo campo con cesto; A1 e A2 a rete; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M alza lob profondi su A1 e A2, a turno.",
+        "Chi riceve gioca una bandeja profonda e rientra a rete; l'altro copre il centro.",
+        "Dopo 6 bandeje a testa le coppie si scambiano con A3 e A4."
+      ],
+      "varianti": [
+        "Variante: M lancia ogni tanto un lob corto, da trasformare in smash."
+      ],
+      "schema": "+------------------------------------+\n|                  M                 |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|      A3                    A4      |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 215,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Primo Lob Obbligato e Risposta in Bandeja",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "bandeja",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Usare la bandeja come risposta standard al lob.",
+      "disposizione": "Partita 2 contro 2; M arbitro.",
+      "esecuzione": [
+        "Ogni punto inizia con un lob di una delle due coppie.",
+        "La coppia a rete deve rispondere con una bandeja, che deve cadere oltre la linea di servizio.",
+        "Chi non risponde con una bandeja corretta perde il punto. Gioco a 10."
+      ],
+      "varianti": [
+        "Variante: Dopo la bandeja il punto è libero."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 216,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Uscita Alta contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare l'uscita alta mirando al centro, con due avversari a rete.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a rete vicino ad A3 e A4.",
+      "esecuzione": [
+        "M alza lob che rimbalzano alti sul vetro di fondo di A1 e A2.",
+        "Chi riceve aspetta l'uscita e colpisce in alto, mirando al centro del campo avversario.",
+        "A3 e A4 rispondono con volée facili; dopo 8 uscite a testa le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 aumentano la pressione dopo 4 colpi."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3          M         A4      |\n|-----------------[R]----------------|\n|                                    |\n|                                    |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A3"
+    },
+    {
+      "id": 217,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Uscita Alta con Doppio Lob",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "stazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Gestire due lob consecutivi con l'uscita alta e il cambio di posizione.",
+      "disposizione": "M a rete con cesto; A1 e A2 a fondo; A3 e A4 a bordo campo a recuperare.",
+      "esecuzione": [
+        "M alza due lob in sequenza: il primo per A1, il secondo per A2.",
+        "A1 e A2 aspettano le uscite e colpiscono in alto, a turno.",
+        "A3 e A4 raccolgono le palle; dopo 4 minuti i ruoli si scambiano."
+      ],
+      "varianti": [
+        "Variante: I due lob diventano più corti, per ridurre il tempo di arretramento."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|                                    |\n|      A3                    A4      |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► M ─► vetro ─► A2"
+    },
+    {
+      "id": 218,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Lob Obbligato dopo l'Uscita Alta",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "lob",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Rimettere in gioco la palla dopo l'uscita alta con un lob profondo.",
+      "disposizione": "Partita 2 contro 2; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Dopo il rimbalzo sul vetro di fondo, il primo colpo deve essere un lob alto e profondo.",
+        "Chi non gioca il lob perde il punto. Vince la coppia che arriva prima a 10."
+      ],
+      "varianti": [
+        "Variante: Il lob vale 1 punto bonus se supera la linea di servizio."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 219,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Uscita Bassa contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Rigiocare l'uscita bassa con un colpo controllato, con due avversari a rete.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a rete vicino ad A3 e A4.",
+      "esecuzione": [
+        "M lancia palle basse sul vetro di fondo di A1 e A2.",
+        "Chi riceve aspetta l'uscita e rigioca basso verso i piedi di A3 e A4.",
+        "A3 e A4 rialzano senza attaccare; dopo 8 uscite a testa le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 possono chiudere solo se la palla sale."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3          M         A4      |\n|-----------------[R]----------------|\n|                                    |\n|                                    |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A3"
+    },
+    {
+      "id": 220,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Uscita Bassa a Staffetta",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "stazione",
+        "rotazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Ripetere l'uscita bassa con cambio rapido dei due allievi.",
+      "disposizione": "M a rete con cesto; A1 e A2 a fondo; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M lancia palle basse sul vetro di fondo, alternando A1 e A2.",
+        "Chi riceve aspetta l'uscita e rigioca basso e profondo, poi lascia il posto.",
+        "Dopo 6 uscite a testa si scambiano le coppie."
+      ],
+      "varianti": [
+        "Variante: M lancia due palle di fila senza avvisare."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|                                    |\n|      A3                    A4      |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 221,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Uscita Bassa nel Corridoio a Premio",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "salida",
+        "gioco_a_punti",
+        "corridoio"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Cercare il corridoio laterale con un'uscita bassa precisa in partita.",
+      "disposizione": "Partita 2 contro 2; corridoio laterale largo 1 metro segnato con nastro; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Un'uscita bassa (colpo sotto la cintura dopo il vetro) che cade nel corridoio vale 1 punto bonus.",
+        "Vince la coppia che arriva prima a 10."
+      ],
+      "varianti": [
+        "Variante: Il bonus vale 2 punti se il colpo supera la linea di servizio."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 222,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Partita con Tre Chiamate Tattiche",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "gioco_a_punti",
+        "schema"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Eseguire uno schema tattico chiamato dal maestro all'inizio di ogni punto.",
+      "disposizione": "Partita 2 contro 2; M arbitro e chiama lo schema.",
+      "esecuzione": [
+        "Prima di ogni punto M chiama uno schema per la coppia alla risposta: 'LOB', 'CHIQUITA' o 'LIBERO'.",
+        "La coppia deve aprire il punto con il colpo chiamato; poi il gioco è libero.",
+        "Chi non rispetta lo schema perde il punto. Si gioca a 10."
+      ],
+      "varianti": [
+        "Variante: M chiama lo schema anche per la coppia al servizio."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 223,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Il Maestro Jolly: Palla Gratis",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "gioco_a_punti",
+        "jolly"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Reagire a un cambio improvviso di palla e riposizionarsi in fretta.",
+      "disposizione": "Partita 2 contro 2; M a bordo campo con cesto.",
+      "esecuzione": [
+        "Si gioca un punto regolare.",
+        "Appena il punto finisce, M lancia una seconda palla in una zona casuale del campo.",
+        "La coppia che la riprende per prima e la gioca dentro il campo guadagna un punto bonus."
+      ],
+      "varianti": [
+        "Variante: La seconda palla è lanciata mentre i giocatori stanno ancora tornando in posizione."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 224,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Fondo, Rete, Chiusura: Costruzione in Tre Colpi",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "intermedio"
+      ],
+      "livello_originale": "Intermedio",
+      "extra": [
+        "transizione",
+        "schema"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Portare la coppia dal fondo alla rete con tre colpi progressivi.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M a bordo campo.",
+      "esecuzione": [
+        "A1 e A2 partono con un colpo profondo, poi giocano una chiquita sui piedi di A3 e A4.",
+        "Dopo la chiquita A1 e A2 salgono a rete e cercano la volée di chiusura.",
+        "Si gioca a 5 punti, poi le coppie si scambiano i ruoli."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 possono rispondere solo con un lob."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: A1 ─► A3 ─► A2 ─► chiusura"
+    },
+    {
+      "id": 225,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Mini-Torneo Intermedio a Rotazione di Coppie",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco",
+        "dritto",
+        "rovescio",
+        "volee_dritto",
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "intermedio",
+        "avanzato"
+      ],
+      "livello_originale": "Intermedio / Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "torneo"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Verificare i colpi di base in tre partite con coppie diverse.",
+      "disposizione": "Quattro allievi, tre partite da 8 punti con coppie a rotazione; M arbitro.",
+      "esecuzione": [
+        "Prima partita: A1+A2 contro A3+A4. Seconda: A1+A3 contro A2+A4. Terza: A1+A4 contro A2+A3.",
+        "Si registrano i punti individuali: 1 punto a ogni giocatore della coppia vincente.",
+        "Vince chi ha accumulato più punti; M assegna a ogni allievo un obiettivo per la lezione successiva."
+      ],
+      "varianti": [
+        "Variante: Ogni vincente di dritto, rovescio o volée vale 1 punto individuale in più."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 226,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Dritto Passante contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "passante",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Superare la coppia a rete con un dritto teso e preciso.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a bordo campo.",
+      "esecuzione": [
+        "M lancia la palla ad A1, che gioca un dritto teso e basso per superare A3 e A4.",
+        "A3 e A4 difendono la rete con volée; se la volée è corta, A2 chiude.",
+        "Si gioca a 8 punti: 1 punto per ogni passante vincente; poi le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: Il passante vale 2 punti se passa tra i due avversari."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► A1 ─► A3 o A4"
+    },
+    {
+      "id": 227,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Dritto a Ritmo Alto con Cambio Chiamato",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "diagonale",
+        "lungolinea",
+        "pressione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Cambiare la direzione del dritto su chiamata, mantenendo la velocità di palla.",
+      "disposizione": "A1 e A2 a fondo da un lato, A3 e A4 a fondo dall'altro; M a bordo campo.",
+      "esecuzione": [
+        "Le due coppie palleggiano in diagonale con il dritto, a ritmo alto.",
+        "M chiama 'LINEA' o 'CROSS': il colpo successivo deve andare nella direzione indicata.",
+        "Chi sbaglia la direzione o l'esecuzione perde il punto: gioco a 10."
+      ],
+      "varianti": [
+        "Variante: M chiama la direzione quando la palla è già in volo."
+      ],
+      "schema": "+------------------------------------+\n|      A4                    A3      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: A1 ─► A3 ─► A1"
+    },
+    {
+      "id": 228,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Punti con Dritto Vincente e Errore Penalizzato",
+      "giocatori": 4,
+      "tipi": [
+        "dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "rischio"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Cercare il dritto vincente accettando il rischio calcolato.",
+      "disposizione": "Partita 2 contro 2 a 15 punti; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Un punto chiuso con un dritto vincente vale 3 punti.",
+        "Un dritto in rete o fuori su palla facile toglie 2 punti alla coppia."
+      ],
+      "varianti": [
+        "Variante: La penalità scende a 1 punto per i colpi fatti sotto pressione."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 229,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rovescio Lob Tattico contro la Coppia a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "lob",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare il rovescio in lob alto e profondo per ribaltare la posizione.",
+      "disposizione": "A1 e A2 a fondo; A3 e A4 a rete dall'altra parte; M con cesto a bordo campo.",
+      "esecuzione": [
+        "M lancia palle veloci sul rovescio di A1 e A2.",
+        "Chi riceve risponde con un lob di rovescio alto e profondo, oltre i due avversari.",
+        "Se il lob supera A3 e A4, A1 e A2 salgono a rete e giocano il punto."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 sono vicini al nastro: il lob deve essere più preciso."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► A1 ─► lob ─► A2"
+    },
+    {
+      "id": 230,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rovescio Tagliato a Coppie: Palla Bassa Obbligata",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "slice",
+        "cooperativo"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Controllare il rovescio tagliato e mantenere la palla sotto il nastro.",
+      "disposizione": "Le due coppie a fondo campo; M a bordo campo come arbitro.",
+      "esecuzione": [
+        "Le due coppie si scambiano solo rovesci tagliati, in diagonale.",
+        "La palla deve passare a non più di 40 cm sopra il nastro.",
+        "Gioco a punti: chi alza la palla troppo o la manda in rete perde il punto, a 10."
+      ],
+      "varianti": [
+        "Variante: Si gioca ogni terzo colpo in linea."
+      ],
+      "schema": "+------------------------------------+\n|      A4                    A3      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: Slice ─► Slice ─► Slice"
+    },
+    {
+      "id": 231,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rovescio Lungolinea a Doppio Valore",
+      "giocatori": 4,
+      "tipi": [
+        "rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "lungolinea"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Sfruttare il rovescio lungolinea come arma tattica.",
+      "disposizione": "Partita 2 contro 2 a 12 punti; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Un punto vinto con un rovescio lungolinea vale 2 punti.",
+        "Un rovescio lungolinea fuori vale -1 punto: vince la coppia che arriva prima a 12."
+      ],
+      "varianti": [
+        "Variante: Il premio si applica solo ai colpi giocati da fondo."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 232,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Dritto d'Attacco in Due Tempi",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "attacco",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Preparare il punto con una prima volée profonda e chiuderlo con la seconda.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a bordo campo.",
+      "esecuzione": [
+        "A3 e A4 giocano palle a media velocità verso il dritto di A1 e A2.",
+        "La prima volée di dritto deve essere profonda; la seconda va nello spazio libero.",
+        "Si gioca a 8 punti: 1 punto per ogni chiusura riuscita."
+      ],
+      "varianti": [
+        "Variante: Il primo colpo deve cadere oltre la linea di servizio."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: A3 ─► A1 ─► A4 ─► A2"
+    },
+    {
+      "id": 233,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Volée di Dritto a Ritmo Alto",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "stazione",
+        "rotazione",
+        "pressione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Mantenere la volée di dritto sotto un ritmo molto alto, con cambio rapido dei compagni.",
+      "disposizione": "M a fondo campo con cesto; A1 e A2 a rete; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M spara palle veloci sul lato del dritto di A1 e A2, a ritmo continuo.",
+        "A1 e A2 giocano volée di dritto di blocco e di spinta, senza arretrare.",
+        "Dopo 4 minuti i due cedono il posto ad A3 e A4."
+      ],
+      "varianti": [
+        "Variante: M riduce l'intervallo tra le palle a 2 secondi."
+      ],
+      "schema": "+------------------------------------+\n|                  M                 |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|      A3                    A4      |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 234,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Dritto Angolata Obbligata",
+      "giocatori": 4,
+      "tipi": [
+        "volee_dritto"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "angolo"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Chiudere con una volée di dritto angolata verso il vetro laterale.",
+      "disposizione": "Partita 2 contro 2; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "La prima volée di dritto di ogni punto deve essere angolata verso il vetro laterale avversario.",
+        "Se la volée non è angolata il punto va agli avversari. Gioco a 10."
+      ],
+      "varianti": [
+        "Variante: L'obbligo vale per ogni volée di dritto, non solo per la prima."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 235,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Rete contro Rete: Volée di Rovescio Veloce",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "regolarita",
+        "pressione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Reggere un duello rapido a rete con la volée di rovescio, senza arretrare.",
+      "disposizione": "Le due coppie a rete, a 1,5 metri dal nastro; M a bordo campo.",
+      "esecuzione": [
+        "Le due coppie si scambiano volée di rovescio a velocità alta.",
+        "Nessuno può fare un passo indietro: chi arretra perde il punto.",
+        "Si gioca a 10 punti; M arbitra."
+      ],
+      "varianti": [
+        "Variante: Ogni punto vinto con una volée di rovescio angolata vale 2."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: A1 ─► A3 ─► A2 ─► A4"
+    },
+    {
+      "id": 236,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Rovescio d'Intercettazione",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "intercettazione",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Intercettare con la volée di rovescio la palla destinata al compagno.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a bordo campo con cesto.",
+      "esecuzione": [
+        "M lancia palle a media velocità verso il compagno di A1, in diagonale.",
+        "A2 legge la traiettoria, si muove lateralmente e intercetta con una volée di rovescio.",
+        "A1 copre il lato lasciato libero: 8 intercettazioni, poi si scambiano i ruoli."
+      ],
+      "varianti": [
+        "Variante: M alterna palle verso A1 e verso A2 senza preavviso."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                  M                 |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► A2 (intercetta)"
+    },
+    {
+      "id": 237,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Volée di Rovescio Tagliata a Premio",
+      "giocatori": 4,
+      "tipi": [
+        "volee_rovescio"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "slice",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare la volée di rovescio tagliata e bassa in partita.",
+      "disposizione": "Partita 2 contro 2 a 12 punti; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Una volée di rovescio tagliata che cade nei primi due metri dopo il nastro vale 2 punti.",
+        "Vince la coppia che arriva prima a 12."
+      ],
+      "varianti": [
+        "Variante: Si aggiunge 1 punto a ogni volée di rovescio che costringe a rialzare."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 238,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Smash Incrociato e Copertura dei Fondisti",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "smash",
+        "diagonale",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare lo smash incrociato con il compagno pronto alla copertura.",
+      "disposizione": "A1 e A2 a rete; A3 e A4 a fondo dall'altra parte; M a rete con cesto vicino ad A3 e A4.",
+      "esecuzione": [
+        "M alza lob alti verso A1 e A2.",
+        "Chi colpisce gioca uno smash incrociato verso A3 o A4; l'altro avanza di un passo.",
+        "A3 e A4 difendono con lob o salida; 10 smash, poi le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: Lo smash che esce oltre la parete laterale vale 3 punti."
+      ],
+      "schema": "+------------------------------------+\n|      A3                    A4      |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|                                    |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► A3"
+    },
+    {
+      "id": 239,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Smash e Bandeja a Ritmo Alto",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "smash",
+        "bandeja",
+        "stazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Alternare smash e bandeja sotto un ritmo alto di lob.",
+      "disposizione": "M a fondo campo con cesto; A1 e A2 a rete; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M alza lob a ritmo continuo, alternando corti e profondi.",
+        "A1 e A2 giocano smash sui lob corti e bandeja sui lob profondi.",
+        "Dopo 4 minuti i due cedono il posto ad A3 e A4."
+      ],
+      "varianti": [
+        "Variante: I lob diventano casuali: la scelta tra smash e bandeja è immediata."
+      ],
+      "schema": "+------------------------------------+\n|                  M                 |\n|                                    |\n|                                    |\n|-----------------[R]----------------|\n|      A1                    A2      |\n|      A3                    A4      |\n|                                    |\n+------------------------------------+\nPalla: M ─► A1 ─► M ─► A2"
+    },
+    {
+      "id": 240,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Punti con Smash Chiuso e Penalità",
+      "giocatori": 4,
+      "tipi": [
+        "palla_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "smash",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Cercare lo smash vincente e ridurre gli errori.",
+      "disposizione": "Partita 2 contro 2 a 12 punti; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Uno smash che chiude il punto vale 2 punti.",
+        "Uno smash sbagliato (in rete o fuori) toglie 1 punto alla coppia."
+      ],
+      "varianti": [
+        "Variante: Gli smash vincenti oltre la parete laterale valgono 3 punti."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 241,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Bajada contro la Coppia a Rete: Bersaglio al Centro",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "bajada",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare la bajada al centro, tra due avversari a rete.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a rete vicino ad A3 e A4.",
+      "esecuzione": [
+        "M alza lob che rimbalzano alti sul vetro di fondo di A1 e A2.",
+        "Chi riceve aspetta l'uscita e gioca una bajada al centro, tra A3 e A4.",
+        "A3 e A4 difendono con volée; si gioca a 8 punti, poi le coppie invertono i ruoli."
+      ],
+      "varianti": [
+        "Variante: Il bersaglio è il corpo di uno dei due avversari."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3          M         A4      |\n|-----------------[R]----------------|\n|                                    |\n|                                    |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A3 o A4"
+    },
+    {
+      "id": 242,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Bajada con Lob Doppi",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "bajada",
+        "stazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Giocare due bajada consecutive con riposizionamento rapido.",
+      "disposizione": "M a rete con cesto; A1 e A2 a fondo; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M alza due lob in rapida successione: il primo per A1, il secondo per A2.",
+        "A1 e A2 giocano la bajada e si riposizionano subito per il lob successivo.",
+        "Dopo 4 minuti si scambiano con A3 e A4."
+      ],
+      "varianti": [
+        "Variante: Il secondo lob arriva prima che A1 abbia finito di riposizionarsi."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|                                    |\n|      A3                    A4      |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A2"
+    },
+    {
+      "id": 243,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Punti con Bajada Obbligata dopo il Vetro",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_alta"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "bajada",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Trasformare ogni uscita alta in un attacco.",
+      "disposizione": "Partita 2 contro 2; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Quando la palla esce alta dal vetro di fondo, la risposta deve essere una bajada.",
+        "Se si gioca un lob o un colpo diverso il punto va agli avversari. Gioco a 12."
+      ],
+      "varianti": [
+        "Variante: La bajada che chiude il punto vale 2."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 244,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Uscita Bassa Aggressiva con Salita a Rete",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "salida",
+        "transizione",
+        "tattica_coppia"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Uscire basso dal vetro e salire subito a rete con la coppia.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M con cesto a rete vicino ad A3 e A4.",
+      "esecuzione": [
+        "M lancia palle basse sul vetro di fondo di A1 e A2.",
+        "Chi riceve rigioca un'uscita bassa sui piedi di A3 e A4 e sale a rete insieme al compagno.",
+        "La coppia deve occupare la rete prima del secondo colpo avversario: 8 ripetizioni."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 rispondono con un lob, e la coppia deve arretrare."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3          M         A4      |\n|-----------------[R]----------------|\n|                                    |\n|                                    |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A3"
+    },
+    {
+      "id": 245,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Stazione Uscita Bassa con Doppia Palla",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "salida",
+        "stazione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Gestire due uscite basse consecutive con riposizionamento.",
+      "disposizione": "M a rete con cesto; A1 e A2 a fondo; A3 e A4 a bordo campo.",
+      "esecuzione": [
+        "M lancia due palle basse in rapida sequenza, una per A1 e una per A2.",
+        "Ognuno aspetta l'uscita, rigioca bassa e si riposiziona subito.",
+        "Dopo 4 minuti i due cedono il posto ad A3 e A4."
+      ],
+      "varianti": [
+        "Variante: La seconda palla va sullo stesso allievo della prima."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|                  M                 |\n|-----------------[R]----------------|\n|                                    |\n|      A3                    A4      |\n|      A1                    A2      |\n+------------------------------------+\nPalla: M ─► vetro ─► A1 ─► A2"
+    },
+    {
+      "id": 246,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Uscita Bassa Obbligata sul Primo Colpo",
+      "giocatori": 4,
+      "tipi": [
+        "uscita_parete_bassa"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "salida",
+        "gioco_a_punti"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Rigiocare basso su ogni palla che esce dal vetro di fondo.",
+      "disposizione": "Partita 2 contro 2; M arbitro.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Il primo colpo dopo il vetro di fondo deve essere un'uscita bassa, sotto la cintura.",
+        "Se il colpo è alto il punto va agli avversari. Gioco a 12."
+      ],
+      "varianti": [
+        "Variante: L'uscita bassa vincente vale 2 punti."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 247,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Partita con Cambio di Ruolo Imposto dal Maestro",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "posizionamento"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Adattarsi a un cambio di posizione improvviso mantenendo la qualità del colpo.",
+      "disposizione": "Partita 2 contro 2; M arbitro e chiama il cambio.",
+      "esecuzione": [
+        "Si gioca a punti.",
+        "Durante lo scambio M può chiamare 'CAMBIO': i due compagni si scambiano di posizione senza fermare il gioco.",
+        "Chi sbaglia il cambio o commette errore perde il punto. Gioco a 12."
+      ],
+      "varianti": [
+        "Variante: Il cambio può essere chiamato solo a una delle due coppie."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 248,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Il Maestro Jolly Aggressivo: Seconda Palla Veloce",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "jolly",
+        "pressione"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Reagire a una seconda palla veloce subito dopo il punto.",
+      "disposizione": "Partita 2 contro 2; M a bordo campo con cesto.",
+      "esecuzione": [
+        "Si gioca un punto regolare.",
+        "Subito dopo, M spara una seconda palla veloce in una zona casuale del campo.",
+        "La coppia che la rimette in campo per prima guadagna un punto bonus."
+      ],
+      "varianti": [
+        "Variante: La seconda palla parte prima che i giocatori ritornino in posizione."
+      ],
+      "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
+    },
+    {
+      "id": 249,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Costruzione e Chiusura in Quattro Fasi",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "avanzato"
+      ],
+      "livello_originale": "Avanzato",
+      "extra": [
+        "transizione",
+        "schema"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Costruire il punto in quattro fasi: difesa, ribaltamento, salita e chiusura.",
+      "disposizione": "A1 e A2 a fondo campo; A3 e A4 a rete dall'altra parte; M a bordo campo.",
+      "esecuzione": [
+        "A1 e A2 difendono con un lob alto e profondo.",
+        "Se il lob supera A3 e A4 e li costringe ad arretrare, A1 e A2 salgono a rete.",
+        "La coppia chiude con una volée: 1 punto per ogni schema completo, a 8."
+      ],
+      "varianti": [
+        "Variante: A3 e A4 possono rispondere solo con un lob."
+      ],
+      "schema": "+------------------------------------+\n|                                    |\n|                                    |\n|      A3                    A4      |\n|-----------------[R]----------------|\n|                                    |\n|                  M                 |\n|      A1                    A2      |\n+------------------------------------+\nPalla: A1 ─► lob ─► A2 ─► chiusura"
+    },
+    {
+      "id": 250,
+      "volume": 5,
+      "origine": "nuovo",
+      "titolo": "Finale Modulo 5: Torneo Individuale a Rotazione",
+      "giocatori": 4,
+      "tipi": [
+        "tattica_gioco"
+      ],
+      "livelli": [
+        "intermedio",
+        "avanzato"
+      ],
+      "livello_originale": "Intermedio / Avanzato",
+      "extra": [
+        "gioco_a_punti",
+        "torneo"
+      ],
+      "affidabilita_tipo": "esplicito",
+      "da_verificare": false,
+      "nota_classificazione": "Esercizio nuovo, progettato per 4 giocatori (il maestro è in campo ma non è uno dei 4), livello intermedio o avanzato.",
+      "obiettivo": "Verificare tattica e tecnica dei quattro allievi in un torneo con coppie a rotazione.",
+      "disposizione": "Quattro allievi, tre partite da 10 punti con coppie a rotazione; M arbitro.",
+      "esecuzione": [
+        "Prima partita: A1+A2 contro A3+A4. Seconda: A1+A3 contro A2+A4. Terza: A1+A4 contro A2+A3.",
+        "Ogni giocatore accumula punti individuali; M annota errori non forzati e punti chiusi.",
+        "Vince chi ha il punteggio più alto; M compila la scheda finale con punti di forza e aree di miglioramento."
+      ],
+      "varianti": [
+        "Variante: Ogni errore non forzato toglie 1 punto individuale."
       ],
       "schema": "+------------------------------------+\n|      A4                            |\n|                                    |\n|                            A3      |\n|-----------------[R]----------------|\n|      A1                            |\n|                  M                 |\n|                            A2      |\n+------------------------------------+\nPalla: Partita 2 vs 2"
     }
