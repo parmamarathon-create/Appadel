@@ -293,6 +293,16 @@ select:focus-visible,
   color: var(--testo-tenue);
 }
 
+.piede-titolo {
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+.piede-volumi {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
 .errore {
   padding: 16px;
   color: #8a1c1c;
