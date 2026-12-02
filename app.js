@@ -116,7 +116,12 @@
     li.id = "drill-" + es.id;
 
     li.appendChild(crea("h2", null, "Drill " + es.id + " – " + es.titolo));
-    li.appendChild(crea("p", "scheda-meta", "Volume " + es.volume));
+    var meta = "Volume " + es.volume;
+    if (es.origine) {
+      // Etichetta da parametri.origini se presente, altrimenti il valore del JSON.
+      meta += " · Origine: " + etichettaDa(p.origini, es.origine);
+    }
+    li.appendChild(crea("p", "scheda-meta", meta));
 
     var etichette = crea("ul", "etichette");
     etichette.setAttribute("aria-label", "Etichette");
@@ -174,11 +179,16 @@
   /* ---------- Avvio ---------- */
 
   function mostraPiede(volumi) {
-    if (!volumi) return;
-    var righe = Object.keys(volumi).map(function (k) {
-      return "Volume " + k + ": " + volumi[k];
+    var chiavi = Object.keys(volumi || {}).sort(function (a, b) {
+      return Number(a) - Number(b);
     });
-    piede.textContent = "Fonti — " + righe.join(" · ");
+    if (!chiavi.length) return;
+    piede.appendChild(crea("p", "piede-titolo", "Fonti"));
+    var ul = crea("ul", "piede-volumi");
+    chiavi.forEach(function (k) {
+      ul.appendChild(crea("li", null, "Volume " + k + ": " + volumi[k]));
+    });
+    piede.appendChild(ul);
   }
 
   function mostraErrore() {

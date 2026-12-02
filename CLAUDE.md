@@ -21,10 +21,14 @@ build, nessun server: `index.html`, `style.css`, `app.js` più i dati in
   (`giocatori`, `tipi`, `livelli`), nell'ordine del JSON. Non scrivere liste
   fisse nel codice.
 - `parametri.definizioni_tipi` contiene spiegazioni solo per alcuni tipi.
-- Campi di un esercizio usati dall'interfaccia: `id`, `volume`, `titolo`,
-  `giocatori`, `tipi`, `livelli`, `obiettivo`, `disposizione`, `esecuzione`,
-  `varianti` (può essere vuota), `schema` (può essere `null`). Gli altri campi
+- Nessun limite fisso su numero di esercizi o di volumi: tutto viene letto
+  dal JSON (`volumi` è un oggetto numero → titolo).
+- Campi di un esercizio usati dall'interfaccia: `id`, `volume`, `origine`,
+  `titolo`, `giocatori`, `tipi`, `livelli`, `obiettivo`, `disposizione`,
+  `esecuzione`, `varianti` (può essere vuota), `schema` (può essere `null`). Gli altri campi
   (es. `extra`, `nota_classificazione`) non sono mostrati.
+- `origine` (oggi `manuale` o `nuovo`) si mostra così com'è; se in futuro
+  esisterà `parametri.origini`, si usa la sua etichetta.
 
 ## Filtro
 - `giocatori` uguale al valore scelto; tipo scelto contenuto in `tipi`;
