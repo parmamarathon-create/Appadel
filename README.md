@@ -16,7 +16,7 @@ framework, senza dipendenze e senza server applicativo.
   esecuzione, varianti e schema del campo (a larghezza fissa, scorrevole in
   orizzontale).
 - Nessun limite fisso: l'app mostra tutti gli esercizi e tutti i volumi
-  presenti nel JSON (oggi 200 esercizi in 4 volumi). I titoli dei volumi
+  presenti nel JSON (oggi 250 esercizi in 5 volumi). I titoli dei volumi
   sono elencati nel piè di pagina.
 - Messaggio chiaro quando nessun esercizio corrisponde ai filtri.
 - Pensata per il telefono, con tema chiaro o scuro automatico in base alle
